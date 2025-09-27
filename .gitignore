@@ -1,0 +1,27 @@
+# Build結果
+bin/
+obj/
+
+/.vs
+
+# 使用者設定
+*.user
+*.suo
+*.userosscache
+*.sln.docstates
+
+# VS Code設定
+.vscode/
+
+# NuGet套件
+*.nupkg
+packages/
+*.snupkg
+
+# ASP.NET Temp Files
+App_Data/
+*.log
+
+# 其他
+*.DS_Store
+Thumbs.db
